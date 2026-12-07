@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My 2027 Wellness Plan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css"></head>
+<body><div class="wrap">
+<header>
+<div><h1>Healthier mind. Happier me. Bigger dreams.</h1>
+<p class="lede">My 2027 wellness plan across eight areas of life, with a tracker for the daily and weekly goals.</p>
+<nav><a href="#tracker">Open tracker</a><a href="#areas">Read my plan</a></nav></div>
+<img class="board" alt="2027 vision board with eight wellness areas: emotional, physical, spiritual, social, financial, occupational, intellectual and environmental" src="board.jpg">
+</header>
+
+<section id="tracker">
+<h2>This week</h2>
+<div class="bar"><span id="range" class="pct"></span><div class="meter" role="progressbar" aria-label="Weekly progress" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div><span class="pct" id="pct">0%</span></div>
+
+<h3 style="margin:8px 0 12px">Daily goals</h3>
+<div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="daily"></tbody></table></div>
+
+<h3 style="margin:28px 0 12px">Weekly goals</h3>
+<div class="weekly" id="weekly"></div>
+</section>
+
+<section id="areas">
+<h2>My plan</h2>
+<p class="lede" style="margin:8px 0 18px">Open an area to see what I’m working on and the action that keeps it moving.</p>
+<div class="areas" id="areaList"></div>
+</section>
+
+<footer><span>Checks save in this browser and start fresh every Monday.</span>
+<span class="confirm" id="confirm"><span>Clear this week?</span><button class="btn pri" id="yes">Clear</button><button class="btn" id="no">Keep</button></span>
+<button class="btn" id="reset">Clear this week</button></footer>
+</div>
+<script src="script.js"></script></body></html>
